@@ -1,13 +1,13 @@
-# ULTIMATE PYTHON FOR CONFORMAL PREDICTION
+# Ultimate Python for Conformal Prediction
 
 This repository contains the detailed python code for all the experiments discussed in the book Ultimate Python for Conformal Prediction published by Orange AVA™.
 The aim of this repository is to provide a hands on experience to the learners and encourage them to try these experiments on their own for better understanding.
 
-# About the Book
+## About the Book
 
 This book introduces readers to Conformal Prediction, a statistical framework that wraps around machine learning models to quantify uncertainty in their predictions and help build reliable decision-making systems. The book focuses on supervised machine learning settings and demonstrates how any predictive model can be transformed into an uncertainty-aware system by constructing statistically valid prediction intervals and prediction sets. Through practical, hands-on examples based on real-world data, the book emphasizes building intuition alongside implementation.
 
-# Target Audience
+## Target Audience
 
 The primary audience of this book includes any working professional with a basic technical
 background like engineers, data scientists along with adjacent fields likes analysts,
@@ -17,7 +17,7 @@ The readers of this book are assumed to have basic exposure mathematical concept
 statistics, probability, along with basic understanding of Machine Learning and its libraries
 like scikitlearn, numpy, pandas and proficiency in python
 
-# What you will learn
+## What you will learn
 
 * Understand why traditional machine learning point predictions are often not enough and why uncertainty quantification is essential for building reliable real-world decision systems.
   
@@ -31,7 +31,7 @@ like scikitlearn, numpy, pandas and proficiency in python
   
 * Understand how conformal prediction can be used in practical business applications to support better and more reliable decision-making.
 
-# About the Author
+## About the Author
 
 [Ravindra Sharma](https://www.linkedin.com/in/ravindra-sharma-832a04156/) has spent over 7 years in the field of Data Science, working across a diverse
 spectrum of environments, from an early fast paced startup to a Multinational Corporation, from a product-based setup to a client based consluting role. He holds a Bachelor&#39;s
